@@ -1,0 +1,42 @@
+[
+  {
+    "category": "Academic Pathways",
+    "topic": "Science Stream",
+    "content": "The Science stream after Grade 12 usually consists of Physics, Chemistry, and Mathematics (PCM) for Engineering, or Physics, Chemistry, and Biology (PCB) for Medical fields. Popular courses include B.Tech, MBBS, B.Sc, and BCA."
+  },
+  {
+    "category": "Academic Pathways",
+    "topic": "Commerce Stream",
+    "content": "Commerce stream focuses on business, trade, and finance. Key subjects are Accountancy, Business Studies, and Economics. Career options include Chartered Accountancy (CA), Company Secretary (CS), B.Com, and BBA."
+  },
+  {
+    "category": "Academic Pathways",
+    "topic": "Arts/Humanities Stream",
+    "content": "Arts or Humanities covers subjects like History, Geography, Political Science, and Psychology. Career paths include Civil Services (IAS/IPS), Journalism, Psychology, Law (BA LLB), and Teaching."
+  },
+  {
+    "category": "Competitive Exams",
+    "topic": "JEE (Joint Entrance Examination)",
+    "content": "JEE is an entrance exam for admission to engineering colleges in India like IITs, NITs, and IIITs. It has two stages: JEE Main and JEE Advanced."
+  },
+  {
+    "category": "Competitive Exams",
+    "topic": "NEET (National Eligibility cum Entrance Test)",
+    "content": "NEET is the qualifying entrance exam for admission to undergraduate medical courses (MBBS/BDS) in government and private medical colleges in India."
+  },
+  {
+    "category": "Higher Education",
+    "topic": "Study Abroad - USA",
+    "content": "To study in the USA, students typically need to take the SAT/ACT for undergraduate admissions and GRE/GMAT for graduate admissions, along with English proficiency tests like TOEFL or IELTS."
+  },
+  {
+    "category": "Skill Development",
+    "topic": "Job Readiness",
+    "content": "Essential skills for job readiness include communication skills, critical thinking, teamwork, and technical proficiency relevant to the field. Building a strong resume and LinkedIn profile is also crucial."
+  },
+  {
+    "category": "Scholarships",
+    "topic": "Common Scholarships",
+    "content": "Popular scholarships include the Fulbright-Nehru, Commonwealth Scholarship, and various government-merit means scholarships. Always check eligibility criteria deadlines."
+  }
+]
